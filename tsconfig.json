@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    // Environment Settings
+    "module": "commonjs",
+    "target": "ES2020",
+    "moduleResolution": "node",
+
+    // Required for Express imports
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+
+    // Source Maps + Declarations
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Type Checking
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // React (you can keep this)
+    "jsx": "react-jsx",
+
+    // Other recommended
+    "skipLibCheck": true,
+    "isolatedModules": true
+  },
+
+  "include": ["src"]
+}
